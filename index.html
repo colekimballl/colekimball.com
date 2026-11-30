@@ -7,6 +7,8 @@
     <meta name="description" content="Cole Kimball is an engineer and founder of Organic Tek, building in the name of love, kindness, and remaining organic.">
     <meta name="author" content="Cole Kimball">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#000000">
+    <meta name="color-scheme" content="dark">
     <link rel="canonical" href="https://colekimball.com/">
 
     <meta property="og:site_name" content="Cole Kimball">
@@ -71,11 +73,13 @@
     </script>
 </head>
 <body>
-    <canvas id="bg"></canvas>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <canvas id="bg" aria-hidden="true"></canvas>
     <div class="vignette" aria-hidden="true"></div>
 
-    <main>
-        <section class="hero section">
+    <main id="main">
+        <section class="hero section" aria-label="Introduction">
             <h1>Cole Kimball</h1>
             <p class="tagline">Engineer &middot; Founder &middot; Organic Tek</p>
             <div class="scroll-hint" aria-hidden="true">
@@ -84,14 +88,15 @@
             </div>
         </section>
 
-        <section class="quote section">
-            <blockquote>If I have seen further it is by standing on the shoulders of giants.</blockquote>
-            <cite><span class="name">Isaac Newton</span><span class="year">1675</span></cite>
+        <section class="about section" aria-label="About">
+            <p class="eyebrow">Who</p>
+            <h2 class="about-title">Engineer &amp; founder<br>of Organic Tek.</h2>
+            <p class="about-body">Building things meant to last&mdash;with love, kindness, and a commitment to remaining organic.</p>
         </section>
 
         <section class="quote section">
-            <blockquote>The scientists of today think deeply instead of clearly. One must be sane to think clearly, but one can think deeply and be quite insane.</blockquote>
-            <cite><span class="name">Nikola Tesla</span><span class="year">1934</span></cite>
+            <blockquote>If I have seen further it is by standing on the shoulders of giants.</blockquote>
+            <cite><span class="name">Isaac Newton</span><span class="year">1675</span></cite>
         </section>
 
         <section class="quote section">
@@ -105,27 +110,21 @@
         </section>
 
         <section class="quote section">
-            <blockquote>Talk is cheap. Show me the code.</blockquote>
-            <cite><span class="name">Linus Torvalds</span><span class="year">2000</span></cite>
-        </section>
-
-        <section class="quote section">
-            <blockquote>As long as you live, keep learning how to live.</blockquote>
-            <cite><span class="name">Seneca</span><span class="year">c. 64 AD</span></cite>
-        </section>
-
-        <section class="quote section">
             <blockquote>Waste no more time arguing what a good man should be. Be one.</blockquote>
             <cite><span class="name">Marcus Aurelius</span><span class="year">c. 170 AD</span></cite>
         </section>
 
-        <section class="manifesto section">
+        <section class="manifesto section" aria-label="Manifesto">
             <p class="lead">To invent and build</p>
             <p class="body">in the name of love, kindness,<br>and remaining organic.</p>
         </section>
 
-        <section class="cta section">
-            <a class="cta-link" href="https://organic-tek.com/" rel="noopener">Organic Tek</a>
+        <section class="cta section" aria-label="Continue">
+            <p class="cta-lead">Continue the work</p>
+            <div class="cta-row">
+                <a class="cta-link" href="https://organic-tek.com/" rel="noopener noreferrer">Organic Tek</a>
+                <a class="cta-link cta-link--ghost" href="https://github.com/colekimballl" rel="noopener noreferrer">GitHub</a>
+            </div>
         </section>
     </main>
 
